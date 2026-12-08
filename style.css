@@ -5,3 +5,13 @@ main{max-width:760px;margin:0 auto;padding:48px 22px 80px}header{display:flex;al
 header img{width:56px;height:56px;border-radius:13px}h1{font-size:30px;margin:0;letter-spacing:-.5px}h2{margin-top:34px;font-size:20px}
 .card{background:var(--card);border:1px solid rgba(127,127,127,.18);border-radius:20px;padding:20px 22px;backdrop-filter:blur(20px)}
 a{color:var(--accent)}p,li{color:var(--fg)}small,.muted{color:var(--muted)}nav a{margin-right:18px;font-weight:600}
+.brand{font-size:20px;letter-spacing:-.3px}.small{font-size:14px}
+.hero{text-align:center;padding:12px 0 8px}.hero h1{font-size:44px;line-height:1.1;letter-spacing:-1px;margin:8px 0 14px}
+.lead{font-size:19px;max-width:620px;margin:0 auto 22px}.badge{display:inline-block}.badge img{display:block;height:60px;width:auto}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 8px}.shots figure{margin:0}
+.shots img{width:100%;height:auto;border-radius:18px;display:block}
+.steps{padding-left:44px}.steps li{margin:8px 0}.faq h3{font-size:17px;margin:18px 0 4px}.faq h3:first-child{margin-top:0}
+.cta{text-align:center;margin:40px 0 10px}footer{margin-top:40px;border-top:1px solid rgba(127,127,127,.2)}
+@media (max-width:560px){.hero h1{font-size:34px}.lead{font-size:17px}.shots{grid-template-columns:repeat(3,1fr);gap:8px}.shots img{border-radius:10px}nav a{margin-right:12px}}
+@media (prefers-color-scheme:dark){.badge img{outline:1px solid rgba(255,255,255,.35);border-radius:9px}}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{margin-right:0}main{overflow-wrap:break-word}
